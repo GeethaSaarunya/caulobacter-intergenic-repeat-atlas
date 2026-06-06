@@ -1,0 +1,4 @@
+candidate_priority_tier,candidate_tier_clean,n_candidates,n_utract_compatible,fraction_utract_compatible,median_downstream_T_count_window,median_downstream_max_T_run_30bp
+Tier_2_stringent_predicted_hairpin_repeat,Tier 2,1652,55,0.0332929782082324,1,2
+Tier_1_high_confidence_predicted_hairpin_repeat,Tier 1,476,11,0.023109243697479,2,2
+Tier_3_permissive_predicted_hairpin_repeat,Tier 3,475,16,0.0336842105263158,1,2

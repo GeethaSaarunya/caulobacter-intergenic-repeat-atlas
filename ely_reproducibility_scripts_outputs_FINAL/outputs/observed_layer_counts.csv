@@ -1,0 +1,5 @@
+layer,observed_count,observed_source
+primary_recurrent_candidates,2637,Script04 primary table
+permissive_hairpin_candidates,2603,Script05 permissive hairpin table
+stringent_hairpin_candidates,2145,Script05 stringent hairpin table
+structure_context_candidates,2637,Script09 final prioritization

@@ -1,0 +1,10 @@
+parameter,value
+script,10b_elyP1_proximity_null_length_strand_matched.R
+run_started,1780454156.86014
+project_dir,/Users/geethasaarunyas/Desktop/Ely
+n_permutations,10000
+seed,20260602
+window_3p,50
+window_5p,100
+window_local,250
+input_candidate_table,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/08b_context_proximity_narrowing/tables/candidate_hairpin_position_proximity_bands.csv

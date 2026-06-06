@@ -1,0 +1,7 @@
+q_key_col,s_key_col,available,n_links,q_match,s_match,both_match,pct_both_match
+q_intergenic_id,s_intergenic_id,TRUE,229043,229043,229043,229043,100
+primary_intergenic_id,partner_intergenic_id,TRUE,229043,229043,229043,229043,100
+qseqid,sseqid,TRUE,229043,229043,229043,229043,100
+primary_blast_id,partner_blast_id,TRUE,229043,229043,229043,229043,100
+q_candidate_id,s_candidate_id,FALSE,229043,,,,
+query_candidate_id,subject_candidate_id,FALSE,229043,,,,

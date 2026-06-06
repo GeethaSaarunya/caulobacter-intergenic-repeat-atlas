@@ -1,0 +1,16 @@
+parameter,value
+script,10d_elyP1_structural_benchmark_utract_optional_rnafold.R
+run_started,1780455019.29048
+project_dir,/Users/geethasaarunyas/Desktop/Ely
+best_hairpin_file,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/05_hairpin_candidates/best_hairpin_per_repeat_candidate.csv
+intergenic_file,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/03_intergenic/intergenic_regions_all.csv
+candidate_file,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/09_structure_context_prioritization/tables/candidate_structure_context_prioritization_all.csv
+utract_min_t,5
+utract_window_min,6
+utract_window_max,14
+utract_scan_downstream_bp,30
+run_rnafold,TRUE
+rnafold_available,FALSE
+rnafold_path,
+n_decoys,100
+max_rnafold_candidates,1000

@@ -1,0 +1,6 @@
+recovery_window_bp,annotation_class,n_known_elements,n_recovered_known_elements,n_candidate_hits,median_distance_bp,recovery_fraction
+0,GANTC_motif_derived_from_FASTA,28802,178,174,0,0.00618012638011249
+50,GANTC_motif_derived_from_FASTA,28802,530,473,19,0.0184014998958406
+100,GANTC_motif_derived_from_FASTA,28802,968,776,46,0.0336087771682522
+250,GANTC_motif_derived_from_FASTA,28802,1723,1239,87,0.059822234567044
+500,GANTC_motif_derived_from_FASTA,28802,2780,1699,189,0.0965210749253524

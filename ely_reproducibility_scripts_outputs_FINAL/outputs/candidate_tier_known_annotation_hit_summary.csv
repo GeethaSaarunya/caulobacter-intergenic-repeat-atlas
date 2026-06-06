@@ -1,0 +1,16 @@
+structure_context_tier,candidate_priority_tier,candidate_structure_context_class,n_candidates,n_candidates_with_known_hit,fraction_with_known_hit,recovery_window_bp
+,Tier_1_high_confidence_predicted_hairpin_repeat,,476,76,0.159663865546218,0
+,Tier_2_stringent_predicted_hairpin_repeat,,1652,74,0.0447941888619855,0
+,Tier_3_permissive_predicted_hairpin_repeat,,475,24,0.0505263157894737,0
+,Tier_1_high_confidence_predicted_hairpin_repeat,,476,130,0.273109243697479,50
+,Tier_2_stringent_predicted_hairpin_repeat,,1652,256,0.154963680387409,50
+,Tier_3_permissive_predicted_hairpin_repeat,,475,87,0.183157894736842,50
+,Tier_1_high_confidence_predicted_hairpin_repeat,,476,198,0.415966386554622,100
+,Tier_2_stringent_predicted_hairpin_repeat,,1652,424,0.256658595641647,100
+,Tier_3_permissive_predicted_hairpin_repeat,,475,154,0.324210526315789,100
+,Tier_1_high_confidence_predicted_hairpin_repeat,,476,262,0.550420168067227,250
+,Tier_2_stringent_predicted_hairpin_repeat,,1652,732,0.443099273607748,250
+,Tier_3_permissive_predicted_hairpin_repeat,,475,245,0.515789473684211,250
+,Tier_1_high_confidence_predicted_hairpin_repeat,,476,329,0.691176470588235,500
+,Tier_2_stringent_predicted_hairpin_repeat,,1652,1048,0.634382566585956,500
+,Tier_3_permissive_predicted_hairpin_repeat,,475,322,0.677894736842105,500

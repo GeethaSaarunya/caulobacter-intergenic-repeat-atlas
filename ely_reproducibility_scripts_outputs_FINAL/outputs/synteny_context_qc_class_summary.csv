@@ -1,0 +1,5 @@
+synteny_context_qc_class,n_links,pct_links
+context_present_no_flank_support,113609,49.6016031924137
+weak_orientation_or_strand_only,101033,49.6016031924137
+moderate_one_or_more_flank_context,11912,49.6016031924137
+strong_two_flank_context_plus_orientation,2489,49.6016031924137

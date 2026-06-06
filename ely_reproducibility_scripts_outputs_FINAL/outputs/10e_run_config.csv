@@ -1,0 +1,8 @@
+parameter,value
+script,10e_elyP1_parameter_sensitivity_stability.R
+run_started,1780455029.23876
+project_dir,/Users/geethasaarunyas/Desktop/Ely
+blast_path,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/04_intergenic_repeats/blast_raw_hits_parsed.csv
+hairpin_path,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/05_hairpin_candidates/hairpin_candidates_raw_top_windows.csv
+proximity_path,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/08b_context_proximity_narrowing/tables/candidate_hairpin_position_proximity_bands.csv
+family_path,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/09_structure_context_prioritization/tables/family_structure_context_prioritization_all.csv

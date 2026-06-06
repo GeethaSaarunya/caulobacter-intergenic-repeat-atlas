@@ -1,0 +1,5 @@
+weight_set,spearman_vs_default,kendall_vs_default,top10_jaccard_vs_default,top25_jaccard_vs_default
+default_0.50_0.25_0.25,1,1,1,1
+tier1_heavy_0.60_0.20_0.20,1,1,1,1
+ready_heavy_0.40_0.40_0.20,1,1,1,1
+balanced_0.33_0.33_0.33,1,1,1,1

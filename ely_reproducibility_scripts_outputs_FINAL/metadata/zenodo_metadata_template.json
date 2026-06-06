@@ -1,0 +1,27 @@
+{
+  "title": "Recurrent intergenic repeats define a hairpin-compatible candidate architecture layer in Caulobacter genomes",
+  "creators": [
+    {
+      "name": "Clarke, Aaron"
+    },
+    {
+      "name": "Saarunya, Geetha",
+      "affiliation": "University of Minnesota Medical School"
+    },
+    {
+      "name": "Ely, Bert",
+      "affiliation": "University of South Carolina"
+    }
+  ],
+  "description": "Final scripts and summary outputs for a six-genome Caulobacter intergenic repeat candidate atlas.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Caulobacter",
+    "intergenic repeats",
+    "CcrM",
+    "GANTC",
+    "hairpin-compatible structure",
+    "microbial genomics"
+  ],
+  "upload_type": "dataset"
+}

@@ -1,0 +1,9 @@
+parameter,value
+script,10c_elyP1_known_element_recovery_benchmark.R
+run_started,1780454650.89383
+project_dir,/Users/geethasaarunyas/Desktop/Ely
+candidate_table,/Users/geethasaarunyas/Desktop/Ely/outputs_elyP1_paper1_thesis/09_structure_context_prioritization/tables/candidate_structure_context_prioritization_all.csv
+external_reference_dir,/Users/geethasaarunyas/Desktop/Ely/data/external/caulobacter_known_annotations
+n_external_reference_files,0
+n_known_annotations_total,45031
+n_gantc_sites_derived,45031

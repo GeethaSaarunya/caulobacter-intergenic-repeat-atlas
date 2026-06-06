@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Recurrent intergenic repeats define a hairpin-compatible candidate architecture layer in Caulobacter genomes"
+message: "If you use these scripts or outputs, please cite the associated manuscript and archived Zenodo record."
+type: software
+authors:
+  - family-names: Clarke
+    given-names: Aaron
+  - family-names: Saarunya
+    given-names: Geetha
+  - family-names: Ely
+    given-names: Bert
+repository-code: "INSERT_GITHUB_URL"
+doi: "INSERT_ZENODO_DOI"
+license: CC-BY-4.0
