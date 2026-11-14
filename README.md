@@ -1,46 +1,80 @@
 # Recurrent intergenic repeats define a hairpin-compatible candidate architecture layer in *Caulobacter* genomes
 
-This repository/package contains the final analysis scripts and summary outputs for the manuscript.
+Supporting materials for manuscript **MGEN-D-26-00424R1**.
 
-## Contents
+## Version 2 supporting materials
 
-- `scripts/` — final R scripts used for the intergenic repeat, hairpin-compatible structure, gene-boundary, GANTC/U-tract, cross-genome QC, null-model, and sensitivity analyses.
-- `outputs/` — summary CSV outputs used in manuscript tables and figures.
-- `figures/` — final vector figure package.
-- `manuscript/` — final manuscript files.
-- `metadata/` — Zenodo/GitHub metadata templates.
+Release identifier: **v2.0.0**. Prepared 14 November 2026.
 
-## Analysis order
+The complete supporting-materials bundle is the named release asset
+`Caulobacter_Atlas_v2.0.0.zip` on the [version 2 release page](https://github.com/GeethaSaarunya/caulobacter-intergenic-repeat-atlas/releases/tag/v2.0.0).
+The release page and asset become accessible when the author publishes the release.
+GitHub's automatically generated “Source code” archives contain only tracked
+repository files; use the named asset for the expanded supplementary materials.
 
-Run the scripts in numeric order:
+The existing `ely_reproducibility_scripts_outputs_FINAL/` directory is an earlier
+manuscript snapshot retained for provenance. Its historical name does not mean it
+contains all revised analyses. A Figshare access link remains pending.
 
-1. `00_elyP1_project_confog.R`
-2. `01_elyP1_validate_genome_inputs_REDO_parallel_duckdb.R`
-3. `02_elyP1_parse_genbank_features_REDO_safe_parallel_duckdb.R`
-4. `03_elyP1_define_intergenic_regions_REDO3_fasta_path_and_typefix.R`
-5. `04_elyP1_self_blast_intergenic_repeats_REDO4_primary_within_genome.R`
-6. `05_elyP1_scan_repeat_hairpin_candidates_REDO3_family_id_fix.R`
-7. `06_elyP1_filter_rank_hairpin_repeat_candidates_REDO1_no_prespecified_what_why.R`
-8. `07_elyP1_cross_genome_conservation_alignment_REDO1_POTATO_SAFE_MSA_fix.R`
-9. `07b_elyP1_conservation_alignment_figures_REDO10_reviewed_layout_fix.R`
-10. `08_elyP1_annotate_genomic_context.R`
-11. `08b_elyP1_context_proximity_narrowing.R`
-12. `09_elyP1_structure_context_prioritization_REDO1_report_fix.R`
-13. Review-response analyses: `10a` through `12`, if rerunning calibration and sensitivity outputs.
+## Existing files
 
-## Key output files
+- [Earlier analysis scripts](ely_reproducibility_scripts_outputs_FINAL/scripts/)
+- [Earlier summary outputs](ely_reproducibility_scripts_outputs_FINAL/outputs/)
+- [Earlier figures](ely_reproducibility_scripts_outputs_FINAL/figures/)
+- [Earlier manuscript files](ely_reproducibility_scripts_outputs_FINAL/manuscript/)
+- [Earlier metadata](ely_reproducibility_scripts_outputs_FINAL/metadata/)
 
-- `observed_vs_dinucleotide_null_calibration.csv`
-- `observed_vs_proximity_null_calibration.csv`
-- `known_element_recovery_by_class_and_window.csv`
-- `utract_summary_by_available_tier.csv`
-- `blast_threshold_sensitivity_summary.csv`
-- `hairpin_filter_sensitivity_summary.csv`
-- `proximity_window_sensitivity_summary.csv`
-- `family_quality_weight_rank_stability_summary.csv`
-- `synteny_context_qc_class_summary.csv`
-- `family_synteny_context_consistency_summary.csv`
+These files are retained for provenance. Their READMEs and manuscript text
+describe that snapshot and may differ from the revised manuscript.
 
-## Notes
+## Revised manuscript materials
 
-The current calibration is a dinucleotide-preserving repeated-seed composition baseline and should not be described as DUST-masked BLAST calibration. External ncRNA/TSS/Rfam resources were not included in the primary analysis; GANTC results are genome-derived motif-context outputs.
+The prepared revision package contains:
+
+1. Analysis scripts and packaged inputs, including the later component,
+   direct-sequence, alignment, context, background and motif assessments.
+2. Main tables and supplementary Tables S1–S14, the primary 476-region catalogue,
+   the separate 634-region sensitivity set, and primary-region and window FASTA files.
+3. Alignment records and supporting audit tables.
+4. Figures and their source data and reconstruction code.
+5. File inventories, source mappings, checksums and verification notes.
+
+The primary catalogue remains **476 regions**. The **634-region** set represents
+an alternative window-selection policy and does not replace the primary set.
+
+The revised study includes **Rfam/Infernal annotation** and mappings of historical
+CIR loci and published regulatory RNAs. The previous README statement that Rfam
+resources were not included described the earlier analysis and must not be
+applied to the revised study.
+
+## Interpretation and verification
+
+The revised background comparison uses 999 dinucleotide-preserving randomized
+catalogues within the retained recurrent-region universe. It is a conditional
+sequence-background comparison, not a complete rerun of recurrence discovery.
+Its Monte Carlo values do not estimate locus-level false-discovery rates or
+account for shared ancestry. GANTC counts measure motif occurrence, not
+methylation, and U-tract context does not establish transcription termination.
+
+Packaging checks confirm file integrity and agreement of key catalogue counts.
+They do not constitute a new end-to-end analytical rerun. Some recovered
+standalone script variants have not been conclusively linked to the original
+executed runs; these remain historical alternatives rather than verified
+production versions. External software, reference databases and all upstream
+genome-processing inputs are not bundled as a complete execution environment.
+
+## Versioning
+
+Version 2 consolidates the recovered revised-manuscript supporting materials.
+It does not redefine scientific results or certify a new end-to-end rerun.
+The release tag identifies the repository commit; the named ZIP asset contains
+separately attached supporting materials, with a complete SHA-256 manifest inside.
+Earlier repository files and releases should be retained.
+
+Inside the ZIP, begin with `START_HERE.txt`. The five numbered directories retain
+original package layouts. Their historical README and status statements are
+source records, not current release-status assertions. See `05_Documentation/REVIEW_GAPS.txt`
+for unresolved script provenance and environment requirements.
+
+Figshare remains the journal-requested supplementary deposit. Add its verified
+access link to this README and the manuscript only after it is assigned.
