@@ -14,7 +14,7 @@ repository files; use the named asset for the expanded supplementary materials.
 
 The existing `ely_reproducibility_scripts_outputs_FINAL/` directory is an earlier
 manuscript snapshot retained for provenance. Its historical name does not mean it
-contains all revised analyses. A Figshare access link remains pending.
+contains all revised analyses.
 
 ## Existing files
 
